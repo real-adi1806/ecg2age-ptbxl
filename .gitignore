@@ -1,0 +1,10 @@
+models/
+cache/
+ref/
+*.log
+ISSUE-DRAFT.md
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env
