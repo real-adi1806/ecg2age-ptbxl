@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "ecg2age-ptbxl: the Broad Institute's ECG2Age network on PTB-XL, with age-bias checks beside Lima et al.'s network"
+authors:
+  - family-names: Krishnan
+    given-names: Adithya
+    orcid: "https://orcid.org/0009-0009-5657-8227"
+version: 0.1.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/real-adi1806/ecg2age-ptbxl"
+keywords:
+  - electrocardiography
+  - biological age
+  - model evaluation
+  - calibration
+  - PTB-XL
